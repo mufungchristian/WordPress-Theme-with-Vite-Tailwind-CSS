@@ -1,0 +1,38 @@
+{
+  "name": "ch2",
+  "version": "1.1.2",
+  "description": "A Vite project with tailwind css using wordpress",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"vite\" \"browser-sync start --config browsersync.config.cjs\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clear": "rimraf bundle && rimraf .vite",
+    "build:watch": "vite build --watch",
+    "watch": "npx browser-sync start --config browsersync.config.cjs",
+    "start": "concurrently \"npm run build:watch\" \"npm run watch\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "browser-sync": "^3.0.3",
+    "concurrently": "^9.1.2",
+    "lightningcss": "^1.29.1",
+    "npm-run-all": "^4.1.5",
+    "path": "^0.12.7",
+    "postcss": "^8.5.3",
+    "rimraf": "^6.0.1",
+    "rollup-plugin-visualizer": "^5.14.0",
+    "tailwindcss": "^4.1.3",
+    "vite": "^6.1.0",
+    "vite-plugin-live-reload": "^3.0.4",
+    "vite-plugin-purgecss": "^0.2.12"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.3",
+    "embla-carousel": "^8.5.2"
+  }
+}
